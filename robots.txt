@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gdeoko.github.io/oko-yuristy-irkutsk-ii-agent/sitemap.xml
